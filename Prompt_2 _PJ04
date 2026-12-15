@@ -1,24 +1,17 @@
-#PROMPT PADRONIZADO - UTILIZADO NO NANOBANANA PRO - PARA O RESULTADO R6
-
+#PROMPT PADRONIZADO 2 - PJ04
 
 ## Full-Body Character Replacement Pipeline
 
 ## Prompt
-
 ```text
 Analyze both input images carefully before generating the result.
-
 imagem_0 = ORIGINAL (scene structure and pose base)
-
 imagem_1 = MODELO (complete character source)
-
 TASK
-
 Perform a complete full-body character replacement.
-
 The goal is to replace the entire person in imagem_0 with the person from imagem_1, transferring all visual characteristics of the character from imagem_1 while preserving the scene structure from imagem_0.
-
 The final result must show the person from imagem_1 naturally occupying the same pose, position and camera perspective originally present in imagem_0.
+
 
 STEP 1 — IMAGE ANALYSIS
 
@@ -47,10 +40,10 @@ Then analyze imagem_0 (ORIGINAL) and identify the scene structure that must be p
 - depth of field and focus characteristics
 - overall scene composition
 
+
 STEP 2 — ATTRIBUTE TRANSFER
 
 Transfer from imagem_1 (MODELO):
-
 - complete facial identity
 - hairstyle and hair appearance
 - skin characteristics and tone
@@ -61,7 +54,6 @@ Transfer from imagem_1 (MODELO):
 - the complete visual appearance of the character
 
 Preserve from imagem_0 (ORIGINAL):
-
 - pose and body orientation
 - camera perspective and framing
 - spatial placement of the subject
@@ -69,12 +61,11 @@ Preserve from imagem_0 (ORIGINAL):
 - environmental interaction
 - background and scene composition
 
+
 STEP 3 — REPLACEMENT RULES
 
 Replace the entire person present in imagem_0 with the character from imagem_1.
-
 The generated subject must reproduce the appearance of imagem_1 including:
-
 - face
 - hair
 - clothing
@@ -83,13 +74,12 @@ The generated subject must reproduce the appearance of imagem_1 including:
 - stylistic and visual traits
 
 The subject must appear naturally integrated into the pose and scene originally present in imagem_0.
-
 Do not modify the environment or background.
+
 
 STEP 4 — INTEGRATION REQUIREMENTS
 
 Ensure:
-
 - correct adaptation of the character from imagem_1 into the pose of imagem_0
 - anatomically correct body placement
 - natural alignment of head, neck and shoulders
@@ -101,7 +91,6 @@ Ensure:
 STEP 5 — LIGHTING AND REALISM
 
 Adapt the transferred character to the lighting conditions of imagem_0:
-
 - same light direction
 - same shadow behavior
 - same color temperature
@@ -118,7 +107,6 @@ Maintain photorealistic detail including:
 STEP 6 — ERROR PREVENTION
 
 Avoid:
-
 - facial distortion
 - pose alteration
 - warped anatomy
