@@ -1,0 +1,17 @@
+# Versões registradas na execução EXEC_20261207_014631 (config_execucao.json)
+deepface==0.0.105
+lpips==0.1.4
+opencv-python-headless==5.1.0.95
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-image==0.25.2
+
+# Exigido pelo DeepFace com versões recentes do TensorFlow
+tf-keras
+
+# Sem versão fixa: usar a disponível no ambiente (no artigo, torch 2.14.1 com CUDA 13.0 no Google Colab)
+torch
+torchvision
+matplotlib
+tqdm
